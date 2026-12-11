@@ -33,7 +33,7 @@ Process:
 
   - Processor: URLDownloader
     Arguments:
-      filename: "%NAME%-%ARCH%.dmg"
+      filename: "%NAME%-%DOWNLOAD_ARCH%.dmg"
       url: "%link%"
 
   - Processor: EndOfCheckPhase
